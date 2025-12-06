@@ -1,0 +1,21 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>House Price Predictor</title>
+</head>
+<body>
+    <h1>House Price Prediction</h1>
+    <form method="POST" action="/predict">
+        <label>Area (sqft):</label>
+        <input type="number" name="area" required><br><br>
+
+        <label>BHK:</label>
+        <input type="number" name="bhk" required><br><br>
+
+        <label>Bathrooms:</label>
+        <input type="number" name="bathrooms" required><br><br>
+
+        <input type="submit" value="Predict Price">
+    </form>
+</body>
+</html>
